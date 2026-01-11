@@ -1,0 +1,7 @@
+2026/01/10 18:23:34 [emerg] 41563#41563: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2026/01/10 18:23:34 [emerg] 41563#41563: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2026/01/10 18:23:34 [emerg] 41563#41563: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2026/01/10 18:23:34 [emerg] 41563#41563: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2026/01/10 18:23:34 [emerg] 41563#41563: bind() to 0.0.0.0:80 failed (98: Address already in use)
+2026/01/10 18:23:34 [emerg] 41563#41563: still could not bind()
+2026/01/10 21:52:22 [error] 57471#57471: *1 access forbidden by rule, client: 192.168.0.205, server: 0.0.0.0:1935
